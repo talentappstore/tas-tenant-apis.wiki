@@ -18,15 +18,15 @@
 
 [Candidate clicks to apply at the simpleapply microservice](#candidate-clicks-to-apply-at-the-simpleapply-microservice)
 
-[The ATS produces the API POST /candidates](#the-ats-produces-the-api-post-candidates)
+[The ATS produces the API POST /candidates](##the-ats-produces-the-api-post-candidates)
 
-[Scenario 2 - a job is advertised on a job board](#scenario-2-a-job-is-advertised-on-a-job-board)
+[Scenario 2 - a job is advertised on a job board](#scenario-2---a-job-is-advertised-on-a-job-board)
 
-[Scenario #2a - a job is advertised in a print publication. Someone searches by code at the careers site and then applies](scenario-#2a-a-job-is-advertised-in-a-print-publication-someone-searches-by-code-at-the-careers-site-and-then-applies)
+[Scenario #2a - a job is advertised in a print publication. Someone searches by code at the careers site and then applies](#scenario-2a---a-job-is-advertised-in-a-print-publication-someone-searches-by-code-at-the-careers-site-and-then-applies)
 
-[Scenario #3 - a job is emailed to a candidate who shares it with another candidate](#scenario-#3)
+[Scenario #3 - a job is emailed to a candidate who shares it with another candidate](#-scenario-3---a-job-is-emailed-to-a-candidate-who-shares-it-with-another-candidate)
 
-[An automated alert for a new job is emailed to a candidate](an-automated-alert-for-a-new-job-is-emailed-to-a-candidate)
+[An automated alert for a new job is emailed to a candidate](#an-automated-alert-for-a-new-job-is-emailed-to-a-candidate)
 
 [That candidate visits the careers site app to view the job](#that-candidate-visits-the-careers-site-app-to-view-the-job)
 
@@ -44,9 +44,10 @@
 
 [They complete an application for the job](#they-complete-an-application-for-the-job)
 
-[Scenario #4 - a job is shared via employee referral to a candidate who applies](#scenario-#4-a-job-is-shared-via-employee-referral-to-a-candiate-who-applies)
+[Scenario #4 - a job is shared via employee referral to a candidate who applies](#scenario-4---a-job-is-shared-via-employee-referral-to-a-candidate-who-applies)
 
-[The employee referral system (refly) has a list of open jobs along with their apply links (via GET /jobs API)]
+[The employee referral system (refly) has a list of open jobs along with their apply links (via GET /jobs API)](##the-employee-referral-system-refly-has-a-list-of-open-jobs-along-with-their-apply-links-via-get-jobs-api)
+
 [The candidate clicks on the link and arrives at the careers site](#the-candidate-clicks-on-the-link-and-arrives-at-the-careers-site)
 
 [The candidate applies at simpleapply](#the-candidate-applies-at-simpleapply)
