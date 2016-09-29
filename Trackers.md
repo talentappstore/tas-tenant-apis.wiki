@@ -50,7 +50,7 @@
 
   * [The candidate clicks on the link and arrives at the careers site](#the-candidate-clicks-on-the-link-and-arrives-at-the-careers-site)
 
-[The candidate applies at simpleapply](#the-candidate-applies-at-simpleapply)
+ * [The candidate applies at simpleapply](#the-candidate-applies-at-simpleapply)
 
 # Overview
 
