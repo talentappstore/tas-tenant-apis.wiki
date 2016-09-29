@@ -1,29 +1,29 @@
 Table of contents
 
-Table of contents
-Overview
-About engagements
-About engagement types
-Related apps
-Diagram
-Billing and financials
-Writing your app
-Resources
-Produce /tenants API
-Dealing with unverified tenants
-Produce /engagementTypes API
-Consume /engagementTypes/deltaPings API
-Produce /landingPage API
-Produce /engagements/byID/{}/tenantDeltaPings API
-Consume GET /engagements/byID/{} API
-Consume POST /engagements/byID/{}/appDetails API - underway
-Get candidate input
-Consume POST /engagements/byID/{}/appDetails API - complete
-Consume GET /candidates/me/homePage
-Other scenarios
-Recognising on hold
-Fetching the view
-HR-XML
+[Table of contents](#table-of-contents)
+[Overview](#overview)
+[About engagements](#about-engagements)
+[About engagement types](#about-engagement-apps)
+[Related apps](#related-apps)
+[Diagram](#diagram)
+[Billing and financials](#billing-and-financials)
+[Writing your app](#writing-your-app)
+[Resources](#resources)
+[Produce /tenants API](#produce-tenants-api)
+[Dealing with unverified tenants](#dealing-with-unverified-tenants)
+[Produce /engagementTypes API](#produce-engagementtypes-api)
+[Consume /engagementTypes/deltaPings API](#consume-engagementtypesdeltapings-api)
+[Produce /landingPage API](#produce-landingpage-api)
+[Produce /engagements/byID/{}/tenantDeltaPings API](#produce-engagementsbyidtenantdeltapings-api)
+[Consume GET /engagements/byID/{} API](#consume-get-engagementsbyid-api)
+[Consume POST /engagements/byID/{}/appDetails API - underway](#consume-post-engagementsbyidappdetails-api---underway)
+[Get candidate input](#get-candidate-input)
+[Consume POST /engagements/byID/{}/appDetails API - complete](#consume-post-engagementsbyidappdetails-api---complete)
+[Consume GET /candidates/me/homePage](#consume-get-candidatesmehomepage)
+[Other scenarios](#other-scenarios)
+[Recognising on hold](#recognising-on-hold)
+[Fetching the view](#fetching-the-view)
+[HR-XML](#hr-xml)
 
 # Overview
 
