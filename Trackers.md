@@ -2,53 +2,53 @@
 
 [Session trackers](#session-trackers)
 
-[Sample logic for maintaining session trackers](#sample-logic-for-maintaining-session-trackers)
+ * [Sample logic for maintaining session trackers](#sample-logic-for-maintaining-session-trackers)
 
-[Web site analytics considerations for session trackers](#web-site-analytics-considerations-for-session-trackers)
+ * [Web site analytics considerations for session trackers](#web-site-analytics-considerations-for-session-trackers)
 
-[Web site search engine optimization (SEO) considerations for session trackers](#web-site-search-engine-optimization-consdiderations-for-session-trackers)
+ * [Web site search engine optimization (SEO) considerations for session trackers](#web-site-search-engine-optimization-consdiderations-for-session-trackers)
 
 [Scenarios](#scenarios)
 
-[Scenario 1 - a legacy ATS uses tracker to pass through legacy source tracking information](#scenario-1---a-legacy-ats-uses-tracker-to-pass-through-legacy-source-tracking-information)
+* [Scenario 1 - a legacy ATS uses tracker to pass through legacy source tracking information](#scenario-1---a-legacy-ats-uses-tracker-to-pass-through-legacy-source-tracking-information)
 
-[Candidate arrives at the job details page on the legacy ATS, via a legacy link](#candidate-arrives-at-the-job-details-on-the-legacy-ats,-via-a-legacy-link)
+  * [Candidate arrives at the job details page on the legacy ATS, via a legacy link](#candidate-arrives-at-the-job-details-on-the-legacy-ats,-via-a-legacy-link)
 
-[ATS creates a session tracker](#ats-creates-a-session-tracker)
+  * [ATS creates a session tracker](#ats-creates-a-session-tracker)
 
-[Candidate clicks to apply at the simpleapply microservice](#candidate-clicks-to-apply-at-the-simpleapply-microservice)
+  * [Candidate clicks to apply at the simpleapply microservice](#candidate-clicks-to-apply-at-the-simpleapply-microservice)
 
-[The ATS produces the API POST /candidates](##the-ats-produces-the-api-post-candidates)
+  * [The ATS produces the API POST /candidates](##the-ats-produces-the-api-post-candidates)
 
-[Scenario 2 - a job is advertised on a job board](#scenario-2---a-job-is-advertised-on-a-job-board)
+  * [Scenario 2 - a job is advertised on a job board](#scenario-2---a-job-is-advertised-on-a-job-board)
 
-[Scenario #2a - a job is advertised in a print publication. Someone searches by code at the careers site and then applies](#scenario-2a---a-job-is-advertised-in-a-print-publication-someone-searches-by-code-at-the-careers-site-and-then-applies)
+  * [Scenario #2a - a job is advertised in a print publication. Someone searches by code at the careers site and then applies](#scenario-2a---a-job-is-advertised-in-a-print-publication-someone-searches-by-code-at-the-careers-site-and-then-applies)
 
-[Scenario #3 - a job is emailed to a candidate who shares it with another candidate](#-scenario-3---a-job-is-emailed-to-a-candidate-who-shares-it-with-another-candidate)
+  * [Scenario #3 - a job is emailed to a candidate who shares it with another candidate](#-scenario-3---a-job-is-emailed-to-a-candidate-who-shares-it-with-another-candidate)
 
-[An automated alert for a new job is emailed to a candidate](#an-automated-alert-for-a-new-job-is-emailed-to-a-candidate)
+  * [An automated alert for a new job is emailed to a candidate](#an-automated-alert-for-a-new-job-is-emailed-to-a-candidate)
 
-[That candidate visits the careers site app to view the job](#that-candidate-visits-the-careers-site-app-to-view-the-job)
+  * [That candidate visits the careers site app to view the job](#that-candidate-visits-the-careers-site-app-to-view-the-job)
 
-[Not interested themselves, candidates clicks to share the job details page on Facebook](#not-interested-themselves-candidates-clicks-to-share-the-job-details-page-on-facebook)
+  * [Not interested themselves, candidates clicks to share the job details page on Facebook](#not-interested-themselves-candidates-clicks-to-share-the-job-details-page-on-facebook)
 
-[The candidate uses Facebook share button which shares the current URL](#the-candidate-uses-facebook-share-button-which-shares-the-current-url)
+  * [The candidate uses Facebook share button which shares the current URL](#the-candidate-uses-facebook-share-button-which-shares-the-current-url)
 
-[A friend sees their Facebook post and clicks through to view the job](#a-friend-sees-their-facebook-post-and-clicks-through-to-view-the-job)
+  * [A friend sees their Facebook post and clicks through to view the job](#a-friend-sees-their-facebook-post-and-clicks-through-to-view-the-job)
 
-[The friend is not interested in that job, but while browsing the careers site they find another job they are interested in](#the-friend-is-not-interested-in-that-job-but-while-browsing-the-careers-site-they-find-another-job-they-are-interested-in)
+  * [The friend is not interested in that job, but while browsing the careers site they find another job they are interested in](#the-friend-is-not-interested-in-that-job-but-while-browsing-the-careers-site-they-find-another-job-they-are-interested-in)
 
-[Leaving for work, they do not have time to apply, so they share the link with themselves via email](#leaving-for-work-they-do-not-have-time-to-apply-so-they-share-the-link-with-themselves-via-email)
+  * [Leaving for work, they do not have time to apply, so they share the link with themselves via email](#leaving-for-work-they-do-not-have-time-to-apply-so-they-share-the-link-with-themselves-via-email)
 
-[On their way to work on the bus, they open the email and return to the careers site on their mobile phone](#on-their-way-to-work-on-the-bus-they-open-the-email-and-return-to-the-careers-site-on-their-mobile-phone)
+  * [On their way to work on the bus, they open the email and return to the careers site on their mobile phone](#on-their-way-to-work-on-the-bus-they-open-the-email-and-return-to-the-careers-site-on-their-mobile-phone)
 
-[They complete an application for the job](#they-complete-an-application-for-the-job)
+  * [They complete an application for the job](#they-complete-an-application-for-the-job)
 
-[Scenario #4 - a job is shared via employee referral to a candidate who applies](#scenario-4---a-job-is-shared-via-employee-referral-to-a-candidate-who-applies)
+* [Scenario #4 - a job is shared via employee referral to a candidate who applies](#scenario-4---a-job-is-shared-via-employee-referral-to-a-candidate-who-applies)
 
-[The employee referral system (refly) has a list of open jobs along with their apply links (via GET /jobs API)](#the-employee-referral-system-refly-has-a-list-of-open-jobs-along-with-their-apply-links-via-get-jobs-api)
+  * [The employee referral system (refly) has a list of open jobs along with their apply links (via GET /jobs API)](#the-employee-referral-system-refly-has-a-list-of-open-jobs-along-with-their-apply-links-via-get-jobs-api)
 
-[The candidate clicks on the link and arrives at the careers site](#the-candidate-clicks-on-the-link-and-arrives-at-the-careers-site)
+  * [The candidate clicks on the link and arrives at the careers site](#the-candidate-clicks-on-the-link-and-arrives-at-the-careers-site)
 
 [The candidate applies at simpleapply](#the-candidate-applies-at-simpleapply)
 
