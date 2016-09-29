@@ -46,7 +46,7 @@
 
 [Scenario #4 - a job is shared via employee referral to a candidate who applies](#scenario-4---a-job-is-shared-via-employee-referral-to-a-candidate-who-applies)
 
-[The employee referral system (refly) has a list of open jobs along with their apply links (via GET /jobs API)](##the-employee-referral-system-refly-has-a-list-of-open-jobs-along-with-their-apply-links-via-get-jobs-api)
+[The employee referral system (refly) has a list of open jobs along with their apply links (via GET /jobs API)](#the-employee-referral-system-refly-has-a-list-of-open-jobs-along-with-their-apply-links-via-get-jobs-api)
 
 [The candidate clicks on the link and arrives at the careers site](#the-candidate-clicks-on-the-link-and-arrives-at-the-careers-site)
 
