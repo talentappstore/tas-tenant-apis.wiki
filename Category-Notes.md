@@ -28,11 +28,12 @@ selects all of that folder's leaves and sub-folders.
 ### Examples
 
 Job
----
+````
 Store jobs
 Support office jobs
    IT
    Marketing
+````
 
 Location
 ````
