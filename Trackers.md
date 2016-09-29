@@ -12,13 +12,13 @@
 
 [Scenario 1 - a legacy ATS uses tracker to pass through legacy source tracking information](#scenario-1---a-legacy-ats-uses-tracker-to-pass-through-legacy-source-tracking-information)
 
-[Candidate arrives at the job details page on the legacy ATS, via a legacy link](#candidate-arrives-at-the-job-details-on-the-legacy-ats-via-a-legacy-link)
+[Candidate arrives at the job details page on the legacy ATS, via a legacy link](#candidate-arrives-at-the-job-details-on-the-legacy-ats,-via-a-legacy-link)
 
 [ATS creates a session tracker](#ats-creates-a-session-tracker)
 
-[Candidate clicks to apply at the simpleapply microservice](#candidates-clicks-to-apply-at-the-simpleapply-microservice)
+[Candidate clicks to apply at the simpleapply microservice](#candidate-clicks-to-apply-at-the-simpleapply-microservice)
 
-[The ATS produces the API POST /candidates](#the-ats-produces-the-api-post-/candidates)
+[The ATS produces the API POST /candidates](#the-ats-produces-the-api-post-candidates)
 
 [Scenario 2 - a job is advertised on a job board](#scenario-2-a-job-is-advertised-on-a-job-board)
 
