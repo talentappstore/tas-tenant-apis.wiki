@@ -20,11 +20,11 @@
 
   * [The ATS produces the API POST /candidates](##the-ats-produces-the-api-post-candidates)
 
- * [Scenario 2 - a job is advertised on a job board](#scenario-2---a-job-is-advertised-on-a-job-board)
+[Scenario 2 - a job is advertised on a job board](#scenario-2---a-job-is-advertised-on-a-job-board)
 
- * [Scenario #2a - a job is advertised in a print publication. Someone searches by code at the careers site and then applies](#scenario-2a---a-job-is-advertised-in-a-print-publication-someone-searches-by-code-at-the-careers-site-and-then-applies)
+ [Scenario #2a - a job is advertised in a print publication. Someone searches by code at the careers site and then applies](#scenario-2a---a-job-is-advertised-in-a-print-publication-someone-searches-by-code-at-the-careers-site-and-then-applies)
 
- * [Scenario #3 - a job is emailed to a candidate who shares it with another candidate](#-scenario-3---a-job-is-emailed-to-a-candidate-who-shares-it-with-another-candidate)
+[Scenario #3 - a job is emailed to a candidate who shares it with another candidate](#-scenario-3---a-job-is-emailed-to-a-candidate-who-shares-it-with-another-candidate)
 
   * [An automated alert for a new job is emailed to a candidate](#an-automated-alert-for-a-new-job-is-emailed-to-a-candidate)
 
