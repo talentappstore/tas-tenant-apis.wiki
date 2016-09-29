@@ -6,11 +6,11 @@
 
 [Web site analytics considerations for session trackers](#web-site-analytics-considerations-for-session-trackers)
 
-[Web site search engine optimization (SEO) considerations for session trackers](#web-site-search-engine-optimization-condiderations-for-session-trackers)
+[Web site search engine optimization (SEO) considerations for session trackers](#web-site-search-engine-optimization-consdiderations-for-session-trackers)
 
 [Scenarios](#scenarios)
 
-[Scenario 1 - a legacy ATS uses tracker to pass through legacy source tracking information](#scenario-1-a-legacy-ats-uses-tracker-to-pass-through-legacy-source-tracking-information)
+[Scenario 1 - a legacy ATS uses tracker to pass through legacy source tracking information](#scenario-1--a-legacy-ats-uses-tracker-to-pass-through-legacy-source-tracking-information)
 
 [Candidate arrives at the job details page on the legacy ATS, via a legacy link](#candidate-arrives-at-the-job-details-on-the-legacy-ats-via-a-legacy-link)
 
