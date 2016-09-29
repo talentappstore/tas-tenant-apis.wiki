@@ -2,47 +2,47 @@
 
 [Overview](#overview)
 
-[About engagements](#about-engagements)
+* [About engagements](#about-engagements)
 
-[About engagement types](#about-engagement-apps)
+* [About engagement types](#about-engagement-apps)
 
-[Related apps](#related-apps)
+* [Related apps](#related-apps)
 
-[Diagram](#diagram)
+* [Diagram](#diagram)
 
 [Billing and financials](#billing-and-financials)
 
 [Writing your app](#writing-your-app)
 
-[Resources](#resources)
+* [Resources](#resources)
 
-[Produce /tenants API](#produce-tenants-api)
+* [Produce /tenants API](#produce-tenants-api)
 
-[Dealing with unverified tenants](#dealing-with-unverified-tenants)
+ * [Dealing with unverified tenants](#dealing-with-unverified-tenants)
 
-[Produce /engagementTypes API](#produce-engagementtypes-api)
+* [Produce /engagementTypes API](#produce-engagementtypes-api)
 
-[Consume /engagementTypes/deltaPings API](#consume-engagementtypesdeltapings-api)
+* [Consume /engagementTypes/deltaPings API](#consume-engagementtypesdeltapings-api)
 
-[Produce /landingPage API](#produce-landingpage-api)
+* [Produce /landingPage API](#produce-landingpage-api)
 
-[Produce /engagements/byID/{}/tenantDeltaPings API](#produce-engagementsbyidtenantdeltapings-api)
+* [Produce /engagements/byID/{}/tenantDeltaPings API](#produce-engagementsbyidtenantdeltapings-api)
 
-[Consume GET /engagements/byID/{} API](#consume-get-engagementsbyid-api)
+* [Consume GET /engagements/byID/{} API](#consume-get-engagementsbyid-api)
 
-[Consume POST /engagements/byID/{}/appDetails API - underway](#consume-post-engagementsbyidappdetails-api---underway)
+* [Consume POST /engagements/byID/{}/appDetails API - underway](#consume-post-engagementsbyidappdetails-api---underway)
 
-[Get candidate input](#get-candidate-input)
+* [Get candidate input](#get-candidate-input)
 
-[Consume POST /engagements/byID/{}/appDetails API - complete](#consume-post-engagementsbyidappdetails-api---complete)
+* [Consume POST /engagements/byID/{}/appDetails API - complete](#consume-post-engagementsbyidappdetails-api---complete)
 
-[Consume GET /candidates/me/homePage](#consume-get-candidatesmehomepage)
+* [Consume GET /candidates/me/homePage](#consume-get-candidatesmehomepage)
 
 [Other scenarios](#other-scenarios)
 
-[Recognising on hold](#recognising-on-hold)
+* [Recognising on hold](#recognising-on-hold)
 
-[Fetching the view](#fetching-the-view)
+* [Fetching the view](#fetching-the-view)
 
 [HR-XML](#hr-xml)
 
