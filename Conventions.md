@@ -1,26 +1,48 @@
-[Conventions])
-[Replication convention](
-[Features](
-[Overview](
-[Example API flow](
-[APIs required for replication](
-[Primary key properties](
-[Error handling in tenant APIs](
-[http status codes](
-[application/problem+json responses](
-[Constant resource representation in tenant APIs](
-[Exception](
-[Tenant-specific web resources](
-[URLs for complex resources](
-[SSO conventions](
-[Add the isSignedIn parameter to outgoing links](
-[Add a filter to handle the isSignedIn parameter on incoming traffic](
-[Tracker session behaviour](
-[Secure redirect](
-[Patterns](
-[Correlation ID in tenant APIs](
-[/{ct}/{ca} (consumer) and /{pt}/{pa} (producer) segments](
-[Examples](
+[Conventions](#conventions)
+
+[Replication convention](#replication-convention)
+
+[Features](#features)
+
+[Overview](#overview)
+
+[Example API flow](#example-api-flow)
+
+[APIs required for replication](#apis-required-for-replication)
+
+[Primary key properties](#primary-key-properties)
+
+[Error handling in tenant APIs](#error-handling-in-tenant-apis)
+
+[http status codes](#http-status-codes)
+
+[application/problem+json responses](#applicationproblemjson-responses)
+
+[Constant resource representation in tenant APIs](#constant-resource-representation-in-tenant-apis)
+
+[Exception](#exception)
+
+[Tenant-specific web resources](#tenant-specific-web-resources)
+
+[URLs for complex resources](#urls-for-complex-resources)
+
+[SSO conventions](#sso-conventions)
+
+[Add the isSignedIn parameter to outgoing links](#add-the-issignedin-parameter-to-outgoing-links)
+
+[Add a filter to handle the isSignedIn parameter on incoming traffic](#add-a-filter-to-handle-the-issignedin-parameter-on-incoming-traffic)
+
+[Tracker session behaviour](#track-session-behaviour)
+
+[Secure redirect](#secure-redirect)
+
+[Patterns](#patterns)
+
+[Correlation ID in tenant APIs](#correlation-id-in-tenant-apis)
+
+[/{ct}/{ca} (consumer) and /{pt}/{pa} (producer) segments](#ctca-consumer-and-ptpa-producer-segments)
+
+[Examples](#examples)
 
 # Conventions
 
