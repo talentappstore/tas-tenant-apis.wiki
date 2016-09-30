@@ -2,27 +2,27 @@
 
 [Choosing whether to use SSO](#choosing-whether-to-use-sso)
 
-[Helping the customer to customize your button(s)](#helping-the-customer-to-customize-your-buttons)
+* [Helping the customer to customize your button(s)](#helping-the-customer-to-customize-your-buttons)
 
-[Drag and drop mapping of buttons to jobs](#drag-and-drop-mapping-of-buttons-to-jobs)
+ * [Drag and drop mapping of buttons to jobs](#drag-and-drop-mapping-of-buttons-to-jobs)
 
-[App-supplied setup pages](#app-supplied-setup-pages)
+ * [App-supplied setup pages](#app-supplied-setup-pages)
 
 [Sequence of events](#sequence-of-events)
 
-[Tenant installs your app](#tenant-installs-your-app)
+* [Tenant installs your app](#tenant-installs-your-app)
 
-[Your app vs the coordinating app](#your-app-vs-the-coordinating-app)
+* [Your app vs the coordinating app](#your-app-vs-the-coordinating-app)
 
-[If your app changes the buttons it produces](#if-your-app-changes-the-buttons-it-produces)
+* [If your app changes the buttons it produces](#if-your-app-changes-the-buttons-it-produces)
 
-[Candidate views the job](#candidate-views-the-jobs)
+* [Candidate views the job](#candidate-views-the-jobs)
 
-[How gates are applied](#how-gates-are-applied)
+* [How gates are applied](#how-gates-are-applied)
 
-[Candidate completes the pre-apply experience](#candidate-completes-the-pre-apply-experience)
-[Candidate satisfies the gate (non-SSO)](#candidate-satisfies-the-gate-non-sso)
-[Candidate applies](#candidate-applies)
+* [Candidate completes the pre-apply experience](#candidate-completes-the-pre-apply-experience)
+* [Candidate satisfies the gate (non-SSO)](#candidate-satisfies-the-gate-non-sso)
+* [Candidate applies](#candidate-applies)
 [Setup page](#setup-pages)
 [General actions](#general-actions)
 
@@ -188,9 +188,9 @@ If your app does not use SSO, you'll pass back the same results for both APIs. I
 
 In the response above:
 
-* *name **corresponds to the actionName from previously.
-* *uri **is the link the user will be led to when they click your button. Since **behaviour **is "redirect", they will be redirected rather than seeing your web page in an iframe inside a modal.
-* *textColor **and **backgroundColor **allow you to customise how the button appears, along with **label **and **disabled**.
+* **name **corresponds to the actionName from previously.
+* **uri **is the link the user will be led to when they click your button. Since **behaviour **is "redirect", they will be redirected rather than seeing your web page in an iframe inside a modal.
+* **textColor **and **backgroundColor **allow you to customise how the button appears, along with **label **and **disabled**.
 
 ## How gates are applied
 
