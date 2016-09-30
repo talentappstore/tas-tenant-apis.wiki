@@ -2,25 +2,25 @@
 
 [Replication convention](#replication-convention)
 
-[Features](#features)
+* [Features](#features)
 
-[Overview](#overview)
+* [Overview](#overview)
 
-[Example API flow](#example-api-flow)
+* [Example API flow](#example-api-flow)
 
-[APIs required for replication](#apis-required-for-replication)
+* [APIs required for replication](#apis-required-for-replication)
 
-[Primary key properties](#primary-key-properties)
+* [Primary key properties](#primary-key-properties)
 
 [Error handling in tenant APIs](#error-handling-in-tenant-apis)
 
-[http status codes](#http-status-codes)
+* [http status codes](#http-status-codes)
 
-[application/problem+json responses](#applicationproblemjson-responses)
+* [application/problem+json responses](#applicationproblemjson-responses)
 
 [Constant resource representation in tenant APIs](#constant-resource-representation-in-tenant-apis)
 
-[Exception](#exception)
+* [Exception](#exception)
 
 [Tenant-specific web resources](#tenant-specific-web-resources)
 
@@ -28,21 +28,21 @@
 
 [SSO conventions](#sso-conventions)
 
-[Add the isSignedIn parameter to outgoing links](#add-the-issignedin-parameter-to-outgoing-links)
+* [Add the isSignedIn parameter to outgoing links](#add-the-issignedin-parameter-to-outgoing-links)
 
-[Add a filter to handle the isSignedIn parameter on incoming traffic](#add-a-filter-to-handle-the-issignedin-parameter-on-incoming-traffic)
+* [Add a filter to handle the isSignedIn parameter on incoming traffic](#add-a-filter-to-handle-the-issignedin-parameter-on-incoming-traffic)
 
-[Tracker session behaviour](#track-session-behaviour)
+* [Tracker session behaviour](#track-session-behaviour)
 
-[Secure redirect](#secure-redirect)
+* [Secure redirect](#secure-redirect)
 
-[Patterns](#patterns)
+* [Patterns](#patterns)
 
 [Correlation ID in tenant APIs](#correlation-id-in-tenant-apis)
 
 [/{ct}/{ca} (consumer) and /{pt}/{pa} (producer) segments](#ctca-consumer-and-ptpa-producer-segments)
 
-[Examples](#examples)
+* [Examples](#examples)
 
 # Conventions
 
