@@ -1,40 +1,51 @@
 [Scenario](#scenario)
-[Jobly (ATS) renders the job details page]
-[Create a tracker]
-[Embed the apply now button]
-[Candidate clicks apply]
-[Apply form]
-[Render for non-logged in candidate]
-[simpleapply fetches edit spec for non-logged in candidate]
-[Candidate logs in to simpleapply]
-[Simpleapply renders its page (candidate logged in)]
-[Re-fetch the edit spec]
-[Absorb the candidate's existing information into the intent]
-[Design decision - replace vs. merge of the candidate's categories]
-[Fetching the candidate's existing information into the intent]
-[How the ATS builds the edit spec]
-[Fetch the required engagements]
-[Set up UI]
-[Display the message]
-[Set up input fields and controls]
-[vcard]
-[Populate default values]
-[Populate category controls]
-[Fetch previously entered data]
-[Load existing resume]
-[Load details of existing applications]
-[Using data from the TAS session]
-[Candidate fills out apply form]
-[Candidate uploads a new resume]
-[Save draft]
-[Candidate edits categories]
-[More candidate interactions with the apply form]
-[Candidate submits application]
-[Render the "Next steps" page]
-[Finalize engagements]
-[ATS processes the event]
-[Processing the tracker]
-[Candidate is redirected back to job details page]
+
+[Jobly (ATS) renders the job details page](#jobly-ats-renders-the-job-details-page)
+
+* [Create a tracker](#create-a-tracker)
+
+* [Embed the apply now button](#embed-the-apply-now-button)
+
+[Candidate clicks apply](#candidate-clicks-apply)
+
+[Apply form](#apply-form)
+
+* [Render for non-logged in candidate](#render-for-non-logged-in-candidate)
+
+* [simpleapply fetches edit spec for non-logged in candidate](#simpleapply-fetches-edit-spec-for-non-logged-in-candidate)
+
+[Candidate logs in to simpleapply](#candidat-logs-in-to-simpleapply)
+
+[Simpleapply renders its page (candidate logged in)](#simpleapply-renders-its-page-candidate-logged-in)
+
+* [Re-fetch the edit spec](#re-fetch-the-edit-spec)
+
+ * [Absorb the candidate's existing information into the intent](#absorb-the-candidates-existing-information-into-the-intent)
+ * [Design decision - replace vs. merge of the candidate's categories](#design-decision---replace-vs-merge-of-the-candidates-categories)
+ * [Fetching the candidate's existing information into the intent](#fetching-the-candidates-existing-information-into-the-intent)
+ * [How the ATS builds the edit spec](#how-the-ats-builds-the-edit-spec)
+ * [Fetch the required engagements](#fetch-the-required-engagements)
+* [Set up UI](#set-up-ui)
+ * [Display the message](#display-the-message)
+ * [Set up input fields and controls](#set-up-input-fields-and-controls)
+ * [vcard](#vcard)
+ * [Populate default values](#populate-default-values)
+ * [Populate category controls](#populate-category-controls)
+* [Fetch previously entered data](#fetch-previously-entered-data)
+ * [Load existing resume](#load-existing-resume)
+ * [Load details of existing applications](#load-details-of-existing-applications)
+ * [Using data from the TAS session](#using-data-from-the-tas-session)
+[Candidate fills out apply form](#candidate-fills-out-an-apply-form)
+* [Candidate uploads a new resume](#candidate-uploads-a-new-resume)
+* [Save draft](#save-draft)
+* [Candidate edits categories](#candidate-edits-categories)
+* [More candidate interactions with the apply form](#more-candidate-interactions-with-the-apply-form)
+[Candidate submits application](#candidate-submits-application)
+* [Render the "Next steps" page](#render-the-next-steps-page)
+[Finalize engagements](#finalize-engagements)
+* [ATS processes the event](#ats-processes-the-event)
+* [Processing the tracker](#processing-the-tracker)
+[Candidate is redirected back to job details page](#candidate-is-redirected-back-to-job-details-page)
 
 
 # Scenario
