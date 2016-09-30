@@ -1,40 +1,40 @@
-Scenario
-Jobly (ATS) renders the job details page
-Create a tracker
-Embed the apply now button
-Candidate clicks apply
-Apply form
-Render for non-logged in candidate
-simpleapply fetches edit spec for non-logged in candidate
-Candidate logs in to simpleapply
-Simpleapply renders its page (candidate logged in)
-Re-fetch the edit spec
-Absorb the candidate's existing information into the intent
-Design decision - replace vs. merge of the candidate's categories
-Fetching the candidate's existing information into the intent
-How the ATS builds the edit spec
-Fetch the required engagements
-Set up UI
-Display the message
-Set up input fields and controls
-vcard
-Populate default values
-Populate category controls
-Fetch previously entered data
-Load existing resume
-Load details of existing applications
-Using data from the TAS session
-Candidate fills out apply form
-Candidate uploads a new resume
-Save draft
-Candidate edits categories
-More candidate interactions with the apply form
-Candidate submits application
-Render the "Next steps" page
-Finalize engagements
-ATS processes the event
-Processing the tracker
-Candidate is redirected back to job details page
+[Scenario](#scenario)
+[Jobly (ATS) renders the job details page]
+[Create a tracker]
+[Embed the apply now button]
+[Candidate clicks apply]
+[Apply form]
+[Render for non-logged in candidate]
+[simpleapply fetches edit spec for non-logged in candidate]
+[Candidate logs in to simpleapply]
+[Simpleapply renders its page (candidate logged in)]
+[Re-fetch the edit spec]
+[Absorb the candidate's existing information into the intent]
+[Design decision - replace vs. merge of the candidate's categories]
+[Fetching the candidate's existing information into the intent]
+[How the ATS builds the edit spec]
+[Fetch the required engagements]
+[Set up UI]
+[Display the message]
+[Set up input fields and controls]
+[vcard]
+[Populate default values]
+[Populate category controls]
+[Fetch previously entered data]
+[Load existing resume]
+[Load details of existing applications]
+[Using data from the TAS session]
+[Candidate fills out apply form]
+[Candidate uploads a new resume]
+[Save draft]
+[Candidate edits categories]
+[More candidate interactions with the apply form]
+[Candidate submits application]
+[Render the "Next steps" page]
+[Finalize engagements]
+[ATS processes the event]
+[Processing the tracker]
+[Candidate is redirected back to job details page]
 
 
 # Scenario
