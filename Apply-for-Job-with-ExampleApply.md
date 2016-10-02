@@ -10,13 +10,13 @@
 
 [Apply form](#apply-form)
 
-* [Render for non-logged in candidate](#render-for-non-logged-in-candidate)
+* [Render for non-silogged in candidate](#render-for-non-logged-in-candidate)
 
-* [simpleapply fetches edit spec for non-logged in candidate](#simpleapply-fetches-edit-spec-for-non-logged-in-candidate)
+* [exampleapply fetches edit spec for non-logged in candidate](#exampleapply-fetches-edit-spec-for-non-logged-in-candidate)
 
-[Candidate logs in to simpleapply](#candidat-logs-in-to-simpleapply)
+[Candidate logs in to exampleapply](#candidat-logs-in-to-exampleapply)
 
-[Simpleapply renders its page (candidate logged in)](#simpleapply-renders-its-page-candidate-logged-in)
+[exampleapply renders its page (candidate logged in)](#exampleapply-renders-its-page-candidate-logged-in)
 
 * [Re-fetch the edit spec](#re-fetch-the-edit-spec)
 
@@ -78,23 +78,23 @@
 This scenario involves these apps:
 
 * jobly, a simple ATS that renders the opening details page with an "apply now" button embedded in it
-* simpleapply, an app that provides the "apply now" user interface, and pushes the job application into the ATS
+* exampleapply, an app that provides the "apply now" user interface, and pushes the job application into the ATS
 * tracker, an app that provides the TAS tracker functionality
 
 In this scenario, a candidate:
 
 * visits the tenant's corporate careers site hosted by jobly to look at a specific opening
 * clicks apply now
-* is sent to the simpleapply app
+* is sent to the exampleapply app
 * logs in using Google
 * completes a job application
 
-Other scenarios that are also handled by simpleapply, but not covered in this doc:
+Other scenarios that are also handled by exampleapply, but not covered in this doc:
 
 * Candidate "registers" interest (does not apply for any specific job), possibly for a given category (e.g. Marketing)
-* Candidate views their "existing data" (e.g. their resume, profile) using simpleapply, but within some larger container that lets also navigate to:
+* Candidate views their "existing data" (e.g. their resume, profile) using exampleapply, but within some larger container that lets also navigate to:
  * their in progress job applications
- * their draft job applications (held by simpleapply)
+ * their draft job applications (held by exampleapply)
 * Candidate applies for a shopping cart of jobs in one operation
 * candidate clicks on a job they have already have a draft for
 * candidate clicks to apply for a job that has a gating job
@@ -175,40 +175,40 @@ The entire job details page, and the apply button within it, are now rendered, s
 Note how the apps that generated the individual button links derived the loggedIn query parameter value from whether the button was generated from an on-behalf API call (logged in candidate) or for an anonymous candidate.
 
 ````
-https://acme.simpleapply.com/jobs/7622?tracker=763019932&relayPage=acme.jobly.com/jobs/7622?loggedIn=false
+https://acme.exampleapply.com/jobs/7622?tracker=763019932&relayPage=acme.jobly.com/jobs/7622?loggedIn=false
 ````
 
-The candidate clicks on the simpleapply link and is directed to the apply form.
+The candidate clicks on the exampleapply link and is directed to the apply form.
 
 # Apply form
 
 Candidate is now at:
 
 ````
-https://acme.simpleapply.com/jobs/7622?tracker=763019932&relayPage=acme.jobly.com/jobs/7622?loggedIn=false
+https://acme.exampleapply.com/jobs/7622?tracker=763019932&relayPage=acme.jobly.com/jobs/7622?loggedIn=false
 ````
 
-simpleapply renders its apply form slightly differently depending on whether a candidate is logged in or not. An anonymous visitor can't complete the form but can only view it. An anonymous visitor also sees the login disco panel embedded at the top of the page.
+exampleapply renders its apply form slightly differently depending on whether a candidate is logged in or not. An anonymous visitor can't complete the form but can only view it. An anonymous visitor also sees the login disco panel embedded at the top of the page.
 
-simpleapply has the loggedIn filter described in conventions.html, but the filter doesn't fire since loggedIn = false.
+exampleapply has the loggedIn filter described in conventions.html, but the filter doesn't fire since loggedIn = false.
 
 The page is white listed in the proxy's SSO settings.
 
-simpleapply checks for the tazzy-saml header. Even though this page is white listed, its possible the candidate did log in previously somewhere else on simpleapply. In this example, the header is not present.
+exampleapply checks for the tazzy-saml header. Even though this page is white listed, its possible the candidate did log in previously somewhere else on exampleapply. In this example, the header is not present.
 
 ## Render for non-logged in candidate
 
-simpleapply's goal is to show as much as possible of the apply "form" to the candidate, so that they can assess how much work it will be, and hopefully be enticed by simpleapply's support for cloud storage (dropbox etc.) for resumes, mobile-friendly UI, ease of login via social networks, etc.
+exampleapply's goal is to show as much as possible of the apply "form" to the candidate, so that they can assess how much work it will be, and hopefully be enticed by exampleapply's support for cloud storage (dropbox etc.) for resumes, mobile-friendly UI, ease of login via social networks, etc.
 
 At the top of this "not logged in" page is an iframe displaying a panel of login controls courtesy of the TAS identity system as per conventions.html.
 
-## simpleapply fetches edit spec for non-logged in candidate
+## exampleapply fetches edit spec for non-logged in candidate
 
-In this example the candidate is not yet logged in, simpleapply can't check for role==internal on the TAS session - instead it can only show those questions that an external candidate would need to answer. If the job is internal only, simpleapply would show no details at all, and would only offer the candidate a way to log in (so they could prove they were internal).
+In this example the candidate is not yet logged in, exampleapply can't check for role==internal on the TAS session - instead it can only show those questions that an external candidate would need to answer. If the job is internal only, exampleapply would show no details at all, and would only offer the candidate a way to log in (so they could prove they were internal).
 
-Deciding what to display to the candidate may involve complex logic, which does not belong inside simpleapply, but is more likely in the ATS.
+Deciding what to display to the candidate may involve complex logic, which does not belong inside exampleapply, but is more likely in the ATS.
 
-simpleapply asks for an **edit spec** for applying to this job by an anonymous candidate.
+exampleapply asks for an **edit spec** for applying to this job by an anonymous candidate.
 
 ````
 POST /editSpecs/fetches/apply/7622/anonymous
@@ -222,66 +222,66 @@ Request:
 
 The response includes all the information needed to render the apply form to an anonymous candidate (we look in more detail later).
 
-We want them to see how easy the process was, but so that no-one can actually apply until they are logged in, simpleapply renders the form with all fields disabled.
+We want them to see how easy the process was, but so that no-one can actually apply until they are logged in, exampleapply renders the form with all fields disabled.
 
-# Candidate logs in to simpleapply
+# Candidate logs in to exampleapply
 
 The candidate sees the apply form, and decides that they are prepared to invest their time in applying, so logs in using Google (within the iframe-ed panel).
 
 TAS redirects the user (still inside the iframe) back to:
 
 ````
-https://acme.simpleapply.com/secure/redirectFor/jobs/7622?tracker=763019932&relayPage=acme.jobly.com/jobs/7622
+https://acme.exampleapply.com/secure/redirectFor/jobs/7622?tracker=763019932&relayPage=acme.jobly.com/jobs/7622
 ````
 
 That resource is now served up, since SSO now allows the request through. It is not a web page but instead responds with a http 302 redirect. The user is redirected to the logged in page, i.e.:
 
 ````
-https://acme.simpleapply.com/secure/jobs/7622?tracker=763019932&relayPage=acme.jobly.com/jobs/7622
+https://acme.exampleapply.com/secure/jobs/7622?tracker=763019932&relayPage=acme.jobly.com/jobs/7622
 The redirect happens to the outer page, not the iframe - so now the user's browser address bar has the above in it, and the candidate is looking at the logged in page.
 ````
 
 Now the candidate has logged in, their roles are available (e.g. role == internal).
 
-Simpleapply re-renders its page, now knowing who the candidate is.
+exampleapply re-renders its page, now knowing who the candidate is.
 
-# Simpleapply renders its page (candidate logged in)
+# exampleapply renders its page (candidate logged in)
 
 ## Re-fetch the edit spec
 
 ### Absorb the candidate's existing information into the intent
 
-Now that the candidate has logged in, simpleapply is ready to re-fetch the application form, this time for real (e.g. maybe now jobly knows who the candidate is, it can detect they've been black-listed and prevent the apply altogether).
+Now that the candidate has logged in, exampleapply is ready to re-fetch the application form, this time for real (e.g. maybe now jobly knows who the candidate is, it can detect they've been black-listed and prevent the apply altogether).
 
 ### Design decision - replace vs. merge of the candidate's categories
 
-The **POST /candidates/me** API, which simpleapply will eventually use to push the edit into the jobly ATS, supports two modes for setting the candidate's categories.
+The **POST /candidates/me** API, which exampleapply will eventually use to push the edit into the jobly ATS, supports two modes for setting the candidate's categories.
 
 _merge_
 The category values in the request are merged with any existing values on the candidate. Suitable for one-click or offline scenarios, e.g. "enter your email here to hear about new finance jobs", where the UI never had a chance to query the candidate's existing data, and does not want to overwrite it.
 _replace_
 The category values in the request completely replace any existing values on the candidate. Suitable for online scenarios, like a conventional apply form, where the candidate logs in and the UI has a chance to present all of their new and existing categories to them for tailoring.
-Simpleapply uses **replace **semantics. Read the rest of this section for more details or skip on.
+exampleapply uses **replace **semantics. Read the rest of this section for more details or skip on.
 
 TODO: make clearer.
 
 At the moment, the intent contains no categories, just the job that the candidate wants to apply to. When we get the edit spec back from jobly we might find some categories in there that were implied by the job for example the job "Co-pilot long-haul, Pacific" might imply expertise == pilot, which might in turn unlock some data entry fields to do with being a pilot.
 
-However simpleapply now wants to merge in any existing category values that the **candidate already has** (assuming they have a row in the ATS).
+However exampleapply now wants to merge in any existing category values that the **candidate already has** (assuming they have a row in the ATS).
 
 For example the candidate might have previously profiled themselves as expertise == CEO.
 
-Simpleapply's philosophy is to encourage candidates to keep their profiles accurate, so in this case it wants to add CEO to the intent.
+exampleapply's philosophy is to encourage candidates to keep their profiles accurate, so in this case it wants to add CEO to the intent.
 
 This may result in the apply form containing information relevant to CEO, possibly confusing the candidate who thought they were applying to be a pilot, and has forgot that they had partially profiled themselves as CEO. On the other hand, it may encourage them to unprofile themselves as CEO, keeping the database cleaner.
 
-In summary, simpleapply uses the philosophy of presenting to the candidate their entire category selections, allowing them to make changes, and then completely overwriting (with semantics == replace) the categories on their candidate record.
+In summary, exampleapply uses the philosophy of presenting to the candidate their entire category selections, allowing them to make changes, and then completely overwriting (with semantics == replace) the categories on their candidate record.
 
-Another philosophy would be for simpleapply to only present the categories related to the job the candidate was applying to, ignoring any other stuff lurking on their candidate record, and then use semantics == merge when applying the changes to the candidate record (via POST /candidates). The advantage to this is that the candidate only has to provide valid data for the job they are applying to, and does not have to clean up their record as a whole.
+Another philosophy would be for exampleapply to only present the categories related to the job the candidate was applying to, ignoring any other stuff lurking on their candidate record, and then use semantics == merge when applying the changes to the candidate record (via POST /candidates). The advantage to this is that the candidate only has to provide valid data for the job they are applying to, and does not have to clean up their record as a whole.
 
 ### Fetching the candidate's existing information into the intent
 
-Since simpleapply is going to use replace semantics for the candidate's categories, it now needs to create a merged set of the candidate's existing category values and the category values indicated in the edit spec.
+Since exampleapply is going to use replace semantics for the candidate's categories, it now needs to create a merged set of the candidate's existing category values and the category values indicated in the edit spec.
 
 ````
 POST /candidates/me/categories/merges
@@ -308,7 +308,7 @@ Request:
 ````
  Response:
 [ { "category": 10032, "values": [ 10034, 10036 ] }, { "category": 10055, "values": [ 1085 ] } ]
-If the API returns 404, the candidate does not already exist. Simpleapply just uses the values from the edit spec in this case.
+If the API returns 404, the candidate does not already exist. exampleapply just uses the values from the edit spec in this case.
 ````
 
 Now:
@@ -318,7 +318,7 @@ Now:
  * what categories they want to end up with, i.e. the sum of what they already had and any new ones
  * the job they want to apply for
 
-Simpleapply again fetches the edit spec, this time using the new intent, and the on-behalf API
+exampleapply again fetches the edit spec, this time using the new intent, and the on-behalf API
 
 ````
 POST /editSpecs/fetches/apply/7622/me
@@ -483,30 +483,30 @@ candidates applying to some specific customer service job must first apply to a 
 ### Fetch the required engagements
 
 TODO.
-Great! Now simpleapply has the details it needs to begin building its UI.
+Great! Now exampleapply has the details it needs to begin building its UI.
 
 ## Set up UI
 
-Simpleapply creates the UI that it will display to the candidate.
+exampleapply creates the UI that it will display to the candidate.
 
-To populate the UI, simpleapply will merge data in from:
+To populate the UI, exampleapply will merge data in from:
 
 * the edit spec (it has default values for some fields, and also contains the category values)
 * from any existing draft for the job being applied for
 * from the existing candidate record if there is one (but not its category values)
-Simpleapply uses a merge strategy that prevents an old draft from overwriting candidate details. E.g. candidate starts to apply for A, saves as a draft with empty personal details, then moves on and applies to B with completed personal details, then returns to apply for A. We don't want the empty personal details on the draft for A to overwrite the filled in details on the candidate record.
+exampleapply uses a merge strategy that prevents an old draft from overwriting candidate details. E.g. candidate starts to apply for A, saves as a draft with empty personal details, then moves on and applies to B with completed personal details, then returns to apply for A. We don't want the empty personal details on the draft for A to overwrite the filled in details on the candidate record.
 
 ### Display the message
 
-At the top of the page, simpleapply displays the message (if any) in the style suggested. In a situation where the job is internal only, and the candidate is not internal, there might be nothing displayed but the message. In other situations there might be no message at all.
+At the top of the page, exampleapply displays the message (if any) in the style suggested. In a situation where the job is internal only, and the candidate is not internal, there might be nothing displayed but the message. In other situations there might be no message at all.
 
 ### Set up input fields and controls
 
-Simpleapply now uses the information from the candidateModel and applicationModel sections to set up the UI - i.e. when applying for a job, these are more or less the application form.
+exampleapply now uses the information from the candidateModel and applicationModel sections to set up the UI - i.e. when applying for a job, these are more or less the application form.
 
  ### vcard
 
-Simpleapply gets existing vcard values:
+exampleapply gets existing vcard values:
 
 ````
 GET /candidates/me/vcard
@@ -535,7 +535,7 @@ The inputModel also includes some default values, e.g. for individual fields in 
 
 ### Populate category controls
 
-Since categories may be large (e.g. a definitive list of every county in the US) it's up to simpleapply to decide how to fetch all possible values so the user can select. For small categories, simpleapply might fetch the entire category. For larger ones, it might use ajax calls to only fetch values as, say, the user clicks to expand a node in the hierarchy.
+Since categories may be large (e.g. a definitive list of every county in the US) it's up to exampleapply to decide how to fetch all possible values so the user can select. For small categories, exampleapply might fetch the entire category. For larger ones, it might use ajax calls to only fetch values as, say, the user clicks to expand a node in the hierarchy.
 
 ````
 Get list of all categories ..
@@ -547,7 +547,7 @@ GET /categories/10033/values
 
 ## Fetch previously entered data
 
-Once the UI has been laid out, simpleapply next needs to load the fields with any existing data (this only applies when there is an existing candidate record). Specifically:
+Once the UI has been laid out, exampleapply next needs to load the fields with any existing data (this only applies when there is an existing candidate record). Specifically:
 
 * the amended intent provides the full set of category values
 * in the case of existing candidates, the fine-grained candidate APIs (e.g. GET /candidates/{}/resume) provide access to the data already held in the ATS
@@ -556,7 +556,7 @@ The classes of items as per above are: personal details (vcard) job alert (notif
 
 ### Load existing resume
 
-Simpleapply fetches details of the candidate's existing resume (not the stream itself which might be enormous) TODO
+exampleapply fetches details of the candidate's existing resume (not the stream itself which might be enormous) TODO
 
 ````
 GET /candidates/me/resume/meta
@@ -571,7 +571,7 @@ Response:
 }
 ````
 
-Simpleapply also displays a link which the candidate can click through on to open their existing resume document. TODO
+exampleapply also displays a link which the candidate can click through on to open their existing resume document. TODO
 
 ````
 GET /candidates/me/resume/asStream
@@ -579,7 +579,7 @@ GET /candidates/me/resume/asStream
 
 ### Load details of existing applications
 
-If the candidate already has a record in the database, Simpleapply now loads up any previously entered candidate data for the job application(s).
+If the candidate already has a record in the database, exampleapply now loads up any previously entered candidate data for the job application(s).
 
 Normally candidates are applying from scratch, so there is no previous data, and then once they have applied, they cannot go back and change any application data.
 
@@ -599,19 +599,19 @@ GET /applications/902533/items
 
 ### Using data from the TAS session
 
-TODO: clarify that simpleapply can access name, image, email off of the SAML assertion using the new helper API. Pre-populate fields in the UberApply form
+TODO: clarify that exampleapply can access name, image, email off of the SAML assertion using the new helper API. Pre-populate fields in the UberApply form
 
 # Candidate fills out apply form
 
-simpleapply now renders the page to the candidate, who can start editing, selecting and generally completing the form.
+exampleapply now renders the page to the candidate, who can start editing, selecting and generally completing the form.
 
 ## Candidate uploads a new resume
 
-The candidate wants to replace their existing resume, so uploads a new document which simpleapply stores somewhere, perhaps in a temporary file.
+The candidate wants to replace their existing resume, so uploads a new document which exampleapply stores somewhere, perhaps in a temporary file.
 
 ## Save draft
 
-simpleapply includes split-level draft functionality. This prevents candidate details being overwritten.
+exampleapply includes split-level draft functionality. This prevents candidate details being overwritten.
 
 A single draft is held for candidate details, keyed by E/N
 A single draft per job being applied for, keyed by E/N/J
@@ -620,15 +620,15 @@ On successful submission
       Candidate and job level drafts are deleted
    Of register
       Candidate level draft is deleted
-The ATS (jobly) is unaware of any draft functionality, simpleapply only pushes completed edits to it.
+The ATS (jobly) is unaware of any draft functionality, exampleapply only pushes completed edits to it.
 
 ## Candidate edits categories
 
-While the candidate is using simpleapply, they may change their categories.
+While the candidate is using exampleapply, they may change their categories.
 
-If they do, then simpleapply must re-fetch the edit spec, since a change in categories may result in knock on changes in the amended intent, and in the input model (e.g. a candidate who adds expertise == pilot must now answer additional questions).
+If they do, then exampleapply must re-fetch the edit spec, since a change in categories may result in knock on changes in the amended intent, and in the input model (e.g. a candidate who adds expertise == pilot must now answer additional questions).
 
-This may be quite involved for simpleapply, as it needs to temporarily preserve any data from the fields (perhaps using its own draft functionality), rebuild the UI using the new edit spec, then reapply that data.
+This may be quite involved for exampleapply, as it needs to temporarily preserve any data from the fields (perhaps using its own draft functionality), rebuild the UI using the new edit spec, then reapply that data.
 
 ## More candidate interactions with the apply form
 
@@ -882,7 +882,7 @@ if (deviceClass == null)
 
 # Candidate is redirected back to job details page
 
-Based on the http result from the event post, simpleapply then displays the "Successful" page.
+Based on the http result from the event post, exampleapply then displays the "Successful" page.
 
 A button on that page links the user back to the relay page (i.e the original job details page in this example of applying for a job).
 
