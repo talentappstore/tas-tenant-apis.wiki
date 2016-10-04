@@ -93,9 +93,7 @@ In this example, the replication primary is an ATS holding the master set of can
 
 This example also shows the use of the repstate app, which acts as a persistent store for the secondary's state during the bulk load phase.
 
---
---
---
+![Conventions Diagram](https://github.com/talentappstore/tas-tenant-apis/blob/master/docs/doc/images/Conventions.png)
 
 ## APIs required for replication
 
