@@ -113,3 +113,5 @@ Auth: hmac (using your app's secret key)
 # Example API flow
 
 A sample flow is shown below:
+
+![Cronkite Diagram](https://github.com/talentappstore/tas-tenant-apis/blob/master/docs/doc/images/Cronkite.png)
